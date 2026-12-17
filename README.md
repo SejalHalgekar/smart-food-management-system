@@ -1,10 +1,19 @@
+ <div align="center">
+
 # 🍽️ Smart Food Management System
 
 **A C++-based application for managing food inventory, customers, orders and food-related operations using Data Structures and Object-Oriented Programming.**
 
+
+<p align="center">
+  <img src="smart-food-banner.png" width="736" alt="Smart Food Management System"/>
+</p>
+
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![OOP](https://img.shields.io/badge/Object--Oriented%20Programming-blueviolet?style=for-the-badge)
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-Algorithms-orange?style=for-the-badge)
+
+</div>
 
 ---
 
@@ -62,6 +71,7 @@ SMART-FOOD-MANAGEMENT-SYSTEM/
 ├── src/
 │   └── SmartFoodManagement.cpp
 │
+├── food-management-banner.png
 └── README.md
 ```
 
@@ -110,13 +120,19 @@ Run on Linux / macOS:
 
 Application screenshots and sample outputs will be added here.
 
-## 👩‍💻 Author
+## 👩‍💻 Project Author
 
 **Sejal Halgekar**
 
-- [GitHub](https://github.com/SejalHalgekar)
-- [LinkedIn](https://www.linkedin.com/in/sejal-halgekar-bbba73356/)
+- GitHub: [SejalHalgekar](https://github.com/SejalHalgekar)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/sejal-halgekar-bbba73356/)
 
 ---
 
+<div align="center">
+
+**Building smarter food management solutions with C++ and Data Structures. 🍽️**
+
 ⭐ If this project caught your interest, feel free to leave a star!
+
+</div>
