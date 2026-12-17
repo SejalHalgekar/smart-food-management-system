@@ -116,13 +116,7 @@ Run on Linux / macOS:
 ./SmartFoodManagement
 ```
 
-## 📸 Screenshots
 
-Application screenshots and sample outputs will be added here.
-
-## 👩‍💻 Project Author
-
-**Sejal Halgekar**
 
 - GitHub: [SejalHalgekar](https://github.com/SejalHalgekar)
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/sejal-halgekar-bbba73356/)
